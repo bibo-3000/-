@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><OutputType>WinExe</OutputType><ApplicationIcon>ikon.ico</ApplicationIcon><TargetFramework>net48</TargetFramework><LangVersion>latest</LangVersion><PlatformTarget>x64</PlatformTarget><Prefer32Bit>false</Prefer32Bit><RootNamespace>EcoRaschetDesktop</RootNamespace><ApplicationManifest>app.manifest</ApplicationManifest><EnableDefaultCompileItems>false</EnableDefaultCompileItems><Nullable>disable</Nullable></PropertyGroup>
+<ItemGroup><Compile Include="ProgramFramework.cs"/><Compile Include="ImportForm.cs"/><Compile Include="PdfImporter.cs"/><Compile Include="HandwrittenSheet.cs"/></ItemGroup>
+<ItemGroup><PackageReference Include="Microsoft.Windows.SDK.Contracts" Version="10.0.26100.1"/></ItemGroup>
+<ItemGroup>
+<Reference Include="System.Windows.Forms"/><Reference Include="System.Drawing"/>
+<Reference Include="System.Memory"><HintPath>lib\System.Memory.dll</HintPath></Reference><Reference Include="System.Buffers"><HintPath>lib\System.Buffers.dll</HintPath></Reference><Reference Include="System.Numerics.Vectors"><HintPath>lib\System.Numerics.Vectors.dll</HintPath></Reference><Reference Include="System.Runtime.CompilerServices.Unsafe"><HintPath>lib\System.Runtime.CompilerServices.Unsafe.dll</HintPath></Reference><Reference Include="Microsoft.Bcl.HashCode"><HintPath>lib\Microsoft.Bcl.HashCode.dll</HintPath></Reference>
+<Reference Include="UglyToad.PdfPig"><HintPath>lib\UglyToad.PdfPig.dll</HintPath></Reference><Reference Include="UglyToad.PdfPig.Core"><HintPath>lib\UglyToad.PdfPig.Core.dll</HintPath></Reference><Reference Include="UglyToad.PdfPig.DocumentLayoutAnalysis"><HintPath>lib\UglyToad.PdfPig.DocumentLayoutAnalysis.dll</HintPath></Reference><Reference Include="UglyToad.PdfPig.Fonts"><HintPath>lib\UglyToad.PdfPig.Fonts.dll</HintPath></Reference><Reference Include="UglyToad.PdfPig.Package"><HintPath>lib\UglyToad.PdfPig.Package.dll</HintPath></Reference><Reference Include="UglyToad.PdfPig.Tokenization"><HintPath>lib\UglyToad.PdfPig.Tokenization.dll</HintPath></Reference><Reference Include="UglyToad.PdfPig.Tokens"><HintPath>lib\UglyToad.PdfPig.Tokens.dll</HintPath></Reference>
+</ItemGroup>
+</Project>
+
+
